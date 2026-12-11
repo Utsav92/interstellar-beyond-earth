@@ -1,0 +1,14 @@
+{
+  "note": "Rounded values from NASA planetary fact sheets. Map positions use circular, coplanar orbits from J2000 mean longitude: illustrative, not an ephemeris. Distances and sizes on the map are compressed.",
+  "bodies": [
+    {"id":"sun","name":"Sun","radiusKm":695700,"au":0,"periodDays":0,"meanLongitudeDeg":0,"color":[1.0,0.78,0.3],"fact":"A G-type main-sequence star holding 99.86% of the system's mass."},
+    {"id":"mercury","name":"Mercury","radiusKm":2440,"au":0.387,"periodDays":87.97,"meanLongitudeDeg":252.25,"color":[0.6,0.57,0.53],"fact":"The smallest planet; it has almost no atmosphere."},
+    {"id":"venus","name":"Venus","radiusKm":6052,"au":0.723,"periodDays":224.70,"meanLongitudeDeg":181.98,"color":[0.9,0.78,0.52],"fact":"A dense CO2 atmosphere makes it the hottest planet."},
+    {"id":"earth","name":"Earth","radiusKm":6371,"au":1.000,"periodDays":365.26,"meanLongitudeDeg":100.46,"color":[0.2,0.45,0.85],"fact":"Our home. Mission 01 takes place 420 km above it.","playable":true},
+    {"id":"mars","name":"Mars","radiusKm":3390,"au":1.524,"periodDays":686.98,"meanLongitudeDeg":355.43,"color":[0.78,0.37,0.2],"fact":"Thin CO2 atmosphere; surface gravity is 0.38 g."},
+    {"id":"jupiter","name":"Jupiter","radiusKm":69911,"au":5.203,"periodDays":4332.6,"meanLongitudeDeg":34.40,"color":[0.8,0.68,0.52],"fact":"The largest planet. Moons include Io, Europa, Ganymede and Callisto."},
+    {"id":"saturn","name":"Saturn","radiusKm":58232,"au":9.537,"periodDays":10759,"meanLongitudeDeg":49.94,"color":[0.87,0.77,0.55],"fact":"Bright ice rings. Moons include Titan and Enceladus.","rings":true},
+    {"id":"uranus","name":"Uranus","radiusKm":25362,"au":19.19,"periodDays":30687,"meanLongitudeDeg":313.23,"color":[0.6,0.84,0.86],"fact":"An ice giant tipped about 98 degrees on its side."},
+    {"id":"neptune","name":"Neptune","radiusKm":24622,"au":30.07,"periodDays":60190,"meanLongitudeDeg":304.88,"color":[0.28,0.42,0.9],"fact":"An ice giant with the fastest winds measured on a planet."}
+  ]
+}

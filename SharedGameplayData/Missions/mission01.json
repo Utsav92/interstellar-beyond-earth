@@ -1,0 +1,28 @@
+{
+  "id": "m01_orbital_rendezvous",
+  "title": "Mission 01: Orbital Rendezvous",
+  "location": "Low Earth orbit, 420 km",
+  "type": ["docking", "equipment_repair", "scientific_investigation"],
+  "description": "Fly Odyssey-X1 to Meridian station, recover the signal data and repair the external equipment that stopped relaying it.",
+  "prerequisites": [],
+  "reward": { "sciencePoints": 250, "unlocks": ["free_flight"] },
+  "parameters": {
+    "fuelStart": 120, "oxygenStartSec": 3600, "timeLimitSec": 1200,
+    "dockMaxOffset": 0.25, "dockMinAxialSpeed": 0.02, "dockMaxAxialSpeed": 0.3,
+    "dockMaxLateralSpeed": 0.1, "dockMaxAngleDeg": 5, "dockMaxRateDeg": 1,
+    "startX": 12, "startY": -6, "startZ": 150
+  },
+  "dialogue": [
+    "Odyssey, Mission Control. Meridian station stopped relaying the deep-space signal. Power up your systems.",
+    "Good power. Bring navigation online.",
+    "Navigation is good. Lock on to Meridian.",
+    "Target locked. Close to within thirty metres. Watch the debris.",
+    "You are close. Line up with the docking port.",
+    "Alignment confirmed. Come in gently, under thirty centimetres per second.",
+    "Capture confirmed. Open the hatch and head aboard.",
+    "The signal recording is in the data core at the far end of the module.",
+    "Data secured. Take the side airlock: recover the spare module, check the collar, repair the antenna and reconnect the array.",
+    "All external work complete. Come back in and return to your seat.",
+    "Outstanding work, Odyssey. The signal is not coming from our solar system. Stand by."
+  ]
+}

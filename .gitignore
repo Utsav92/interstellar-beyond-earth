@@ -1,0 +1,11 @@
+build/
+UnrealGame/Binaries/
+UnrealGame/Intermediate/
+UnrealGame/Saved/
+UnrealGame/DerivedDataCache/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+__pycache__/
+# generated from SharedAssets by Scripts/unreal.sh import
+UnrealGame/Content/

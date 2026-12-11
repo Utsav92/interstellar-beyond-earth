@@ -1,0 +1,23 @@
+{
+  "note": "500 held-out seeds at full difficulty (start 35 m, +/-5 m, +/-10 deg). Simulation only.",
+  "pd_guidance": {
+    "episodes": 500,
+    "success": 1.0,
+    "crash_or_reject": 0.0,
+    "timeout": 0.0,
+    "fuel_kg": 8.18164935874939,
+    "seconds_to_dock": 126.7025,
+    "final_angle_deg": 0.0,
+    "final_offset_m": 7.869479146413417e-05
+  },
+  "ppo": {
+    "episodes": 500,
+    "success": 1.0,
+    "crash_or_reject": 0.0,
+    "timeout": 0.0,
+    "fuel_kg": 16.427221761703493,
+    "seconds_to_dock": 26.966,
+    "final_angle_deg": 0.29755722048671374,
+    "final_offset_m": 0.03965961882691155
+  }
+}

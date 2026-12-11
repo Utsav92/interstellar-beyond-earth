@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scheme version="1.7">
+ <BuildAction><BuildActionEntries><BuildActionEntry buildForRunning="YES"><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="42AEFBAE01D2DFD981F7DA7D" BuildableName="Interstellar.app" BlueprintName="Interstellar" ReferencedContainer="container:Interstellar.xcodeproj"/></BuildActionEntry></BuildActionEntries></BuildAction>
+ <LaunchAction buildConfiguration="Debug"><BuildableProductRunnable><BuildableReference BuildableIdentifier="primary" BlueprintIdentifier="42AEFBAE01D2DFD981F7DA7D" BuildableName="Interstellar.app" BlueprintName="Interstellar" ReferencedContainer="container:Interstellar.xcodeproj"/></BuildableProductRunnable></LaunchAction>
+</Scheme>

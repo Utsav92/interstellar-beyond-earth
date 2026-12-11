@@ -1,0 +1,4 @@
+{ "id": "odyssey_x1", "name": "Odyssey-X1", "fictional": true,
+  "dryMassKg": 7600, "rcsForceN": 1600, "mainEngineN": 12000,
+  "inertiaKgM2": [18000, 20000, 12000], "dockingPortOffsetM": 4.0,
+  "note": "Reference copy. The authoritative constants are in Core/src/ibe_core.cpp." }

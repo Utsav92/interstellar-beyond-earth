@@ -1,0 +1,15 @@
+{
+  "fp16": {
+    "max_abs_diff": 0.004038631916046143,
+    "latency_ms": 0.0796,
+    "bytes": 43682
+  },
+  "fp32": {
+    "max_abs_diff": 5.364418029785156e-07,
+    "latency_ms": 0.153,
+    "bytes": 82779
+  },
+  "torch_cpu_latency_ms": 0.0259,
+  "torch_mps_latency_ms": 1.1457,
+  "parameters": 19846
+}
